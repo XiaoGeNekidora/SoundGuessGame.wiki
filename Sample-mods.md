@@ -1,0 +1,1 @@
+For the pokemon mod, please see: [Pokemon Mod Github](https://github.com/XiaoGeNintendo/SoundGuessGamePokemonMod)
