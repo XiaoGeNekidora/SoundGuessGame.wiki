@@ -47,7 +47,7 @@ public class PokemonMod extends Mod{
 	}
 
 	@Override
-	public boolean isCorrect(int id, String name) {
+	public String isCorrect(int id, String name) { //Before Build Version 2, you should return a boolean
 		
 	}
 	
@@ -63,9 +63,11 @@ All this functions should be implemented.
 - **isIdOk(int)** should return if #id is a valid id in your mod
 - **getLimit()** should return the maximum possible id. This function is used to generate random ids by the system. See code examples and source for details.
 - **onAcquired(int)** should return what will be given to the player after one correctly guessed the #id creature in your mod. For each entry, String is its name and URL is its position. Note: plz start your name with a identifier: "M" for a music resource, "P" for an image resource, "o" for other resource case sensetive! For example, a link to an image resources named "photo" should be named "Pphoto". See mod samples for details.
-- **isCorrect(int,String)** should return whether the string is a possible name for #id creature.
+- **isCorrect(int,String)** should return whether the string is a possible name for #id creature. Note, after build 2, you need to return a string. The first letter of the string is the status or verdict. It should be a letter "C" for correct, "W" for incorrect, "U" for checker internal error. Then the last part of the string will be used as a comment and will be displayed to the user. If you are building a mod for games before build2, just return a boolean value. 
 # Other Optional functions
 - **supportVoice()** should return whether this mod supports voice guessing feature
 - **supportPicture()** should return whether this mod supports picture guessing feature
+You can see the version of build by `SoundGuess.build`
+
 # Export
 Finally, export your mod into a jar file and release and enjoy! Hooray!
